@@ -1,0 +1,1 @@
+Update 1.0: Dateien index.html, manifest.webmanifest, sw.js und icon.png im GitHub Repository galactic-empire im Hauptordner ersetzen. GitHub Pages veroeffentlicht dann das Update. Bitte vorher Spielstand sichern. Alte Version 0.4 wird beim ersten Start soweit moeglich uebernommen.
